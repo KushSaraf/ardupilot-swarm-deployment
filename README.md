@@ -10,6 +10,8 @@ This repository provides an automated, scalable framework to run a **Multi-Drone
 
 ---
 
+![Drones in the Gazebo World](images/img2.jpeg)
+
 ## 🛠️ Getting Started
 
 ### 1. Installation & Environment Setup
